@@ -71,10 +71,10 @@ This method reports if the ToF sensor is detecting something in range of the sen
 ```js
 //Example:
 if(tofsensor.inRange()) {
-      System.out.println("distance: " + tofsensor.getDistance()+ " " + tofsensor.getError());
-    } else {
-      System.out.println("out of range");
-    }
+  System.out.println("distance: " + tofsensor.getDistance());
+} else {
+  System.out.println("out of range");
+}
 ```
 ### getDistance
 Parameters:
