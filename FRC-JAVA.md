@@ -66,7 +66,7 @@ Parameters:
 Returns:
 * boolean
 
-This method reports if the ToF sensor is detecting something in range of the sensor. It should ALWAYS be used to handle and out of range error before calling getDistance().
+This method reports if the ToF sensor is detecting something in range of the sensor. It should **ALWAYS** be used to handle and out of range error before calling getDistance().
 
 ```js
 //Example:
@@ -76,6 +76,14 @@ if(tofsensor.inRange()) {
       System.out.println("out of range");
     }
 ```
+### getDistance
+Parameters:
+* void
+
+Returns:
+* int
+
+The getDistance method returns the distance detected by the ToF sensor in millimeters.
 
 ### setHardwareCANAddress
 Parameters:
