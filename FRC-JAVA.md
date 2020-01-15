@@ -59,6 +59,24 @@ public class Robot extends TimedRobot {
 
 }
 ```
+### inRange
+Parameters:
+* void
+
+Returns:
+* boolean
+
+This method reports if the ToF sensor is detecting something in range of the sensor. It should ALWAYS be used to handle and out of range error before calling getDistance().
+
+```js
+//Example:
+if(tofsensor.inRange()) {
+      System.out.println("distance: " + tofsensor.getDistance()+ " " + tofsensor.getError());
+    } else {
+      System.out.println("out of range");
+    }
+```
+
 ### setHardwareCANAddress
 Parameters:
 * int newID
