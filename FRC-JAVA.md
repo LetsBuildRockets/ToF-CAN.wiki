@@ -84,6 +84,38 @@ Returns:
 * int
 
 The getDistance method returns the distance detected by the ToF sensor in millimeters.
+```js
+//Example:
+if(tofsensor.inRange()) {
+  int distance_mm = tofsensor.getDistance();
+  float distance_ft = distance_mm / 304.8;
+} else {
+  System.out.println("out of range");
+}
+```
+### getError
+Parameters:
+* void
+
+Returns:
+* int
+
+This method returns the current error code from the Tof Sensor
+```js
+// Error codes
+private static final byte ERROR_NONE = 0;
+private static final byte ERROR_OUT_OF_RANGE = 1;
+private static final byte ERROR_WRITING_TO_CAN = 2;
+private static final byte ERROR_INIT_CAN = 3;
+private static final byte ERROR_INIT_VL53L0X = 4;
+private static final byte ERROR_BAD_CTRL_BYTE = 5;
+private static final byte ERROR_NOT_ENOUGH_DATA_BYTES = 6;
+
+// Example:
+if(tofsensor.getError() == ERROR_WRITING_TO_CAN) {
+  System.out.println("unable to write to CAN bus!");
+}
+```
 
 ### setHardwareCANAddress
 Parameters:
