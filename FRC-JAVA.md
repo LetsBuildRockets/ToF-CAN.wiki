@@ -123,6 +123,20 @@ Parameters:
 Returns:
 * int - sensor hardware ID
 
+### getFirwareVersion
+Parameters:
+* void
+
+Returns:
+* VersionNumber - VersionNumber object
+
+The getFirwareVersion method returns the current firmware version on the ToF Sensor. The return object has two fields, .major and .minor, which store the major and minor firmware version.
+
+```js
+//Example:
+System.out.println("ToF Sensor has firmware version: " + tofsensor.getFirwareVersion().toString());
+```
+
 ### setHardwareCANAddress
 Parameters:
 * int newID
