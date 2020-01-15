@@ -130,7 +130,7 @@ Parameters:
 Returns:
 * VersionNumber - VersionNumber object
 
-The getFirwareVersion method returns the current firmware version on the ToF Sensor. The return object has two fields, .major and .minor, which store the major and minor firmware version.
+The getFirwareVersion method returns the current firmware version on the ToF Sensor. The return object has two fields, .major and .minor, which store the major and minor firmware version. There is also a .toString() method that will convert the firmware version to a readable version number in the format: x.y
 
 ```js
 //Example:
