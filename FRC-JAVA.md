@@ -36,7 +36,7 @@ import org.letsbuildrockets.libs.TimeOfFlightSensor;
 ## TimeOfFlightSensor Methods
 ### Constructor
 Parameters:
-* int ID
+* int ID - ToF Sensor Hardware ID
 
 Returns:
 * TimeOfFlightSensor 
@@ -64,7 +64,7 @@ Parameters:
 * void
 
 Returns:
-* boolean
+* boolean - in range
 
 This method reports if the ToF sensor is detecting something in range of the sensor. It should **ALWAYS** be used to handle and out of range error before calling getDistance().
 
@@ -81,7 +81,7 @@ Parameters:
 * void
 
 Returns:
-* int
+* int - distance in mm
 
 The getDistance method returns the distance detected by the ToF sensor in millimeters.
 ```js
@@ -98,7 +98,7 @@ Parameters:
 * void
 
 Returns:
-* int
+* int - Error code
 
 This method returns the current error code from the Tof Sensor
 ```js
@@ -116,6 +116,12 @@ if(tofsensor.getError() == ERROR_WRITING_TO_CAN) {
   System.out.println("unable to write to CAN bus!");
 }
 ```
+### getID
+Parameters:
+* void
+
+Returns:
+* int - sensor hardware ID
 
 ### setHardwareCANAddress
 Parameters:
